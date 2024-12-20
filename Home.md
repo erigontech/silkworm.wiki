@@ -1,1 +1,1 @@
-Welcome to the silkworm wiki!
+[Documentation](/erigontech/silkworm/tree/master/docs)
